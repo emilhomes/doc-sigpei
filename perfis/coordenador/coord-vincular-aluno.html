@@ -1,0 +1,130 @@
+<div class="page-container">
+            
+            <div class="hero-title">
+                <h1>Vincular Aluno ao Professor</h1>
+                <p>
+                    Este fluxo explica como um Coordenador gerencia os alunos e seus Planos
+                    Educacionais Individualizados (PEI) em uma escola e ano letivo
+                    específicos.
+                </p>
+            </div>
+
+            <section style="margin-bottom: 3rem; margin-top: 3rem;">
+                <div class="section-title">
+                    <div class="section-marker"></div>
+                    <h2>Vinculando Aluno ao Professor</h2>
+                </div>
+
+                <p>
+                    No painel do coordenador, selecione a opção <strong>"Alunos"</strong>.
+                </p>
+
+                <img src="../public/images/imgs_coordenador/vincular-aluno/pagina-alunos.png" alt="">
+
+                <p>
+                   Clique no botão <strong>"Criar/Vincular Aluno"</strong>.
+                </p>
+
+                <img src="../public/images/imgs_coordenador/vincular-aluno/botao-criar-vinculo.png" alt="">
+
+                <p>
+                    Digite o CPF do aluno e clique no botão <strong>"Buscar CPF"</strong>.
+                </p>
+
+                <img src="../public/images/imgs_coordenador/vincular-aluno/buscar-cpf.png" alt="">
+
+                <p>
+                    O sistema irá tratar quatro cenários:
+                </p>
+
+                <ol>
+                    <li>
+                        <strong>Aluno não vinculado:</strong> Se o CPF não for
+                        encontrado, um formulário de "Novo aluno" é exibido. O coordenador
+                        preencherá nome, cpf, data de nascimento, responsável, laudo e
+                        caracterização. Ao salvar, o aluno aparecerá na lista de alunos
+                        vinculados à escola.
+
+                        <img src="../public/images/imgs_coordenador/vincular-aluno/vincular-aluno.png" alt="">
+                    </li>
+
+                    <li>
+                        <strong>Aluno já vinculado:</strong> Se o aluno já possui um
+                        PEI vinculado à escola e ano letivo atuais, o sistema informa que é
+                        necessário desvincular primeiro para cadastrá-lo novamente.
+
+                        <img src="../public/images/imgs_coordenador/vincular-aluno/aluno-vinculado.png" alt="">
+                    </li>
+
+                    <li>
+                        <strong>Aluno Vinculado (Sem Escola):</strong> Se o aluno já
+                        possui um PEI para o ano, mas não está vinculado a nenhuma escola,
+                        o sistema oferece a opção de vinculá-lo clicando em "Continuar"
+
+                        <img src="../public/images/imgs_coordenador/vincular-aluno/aluno-vinculado-sem-escola.png" alt="">
+                    </li>
+
+                    <li>
+                        <strong>4.4. Aluno Vinculado (Outra Escola):</strong> Se o aluno
+                        existe, mas está vinculado a outra escola, o sistema pergunta se
+                        deseja vincular agora e criar o PEI correspondente.
+
+                        <img src="../public/images/imgs_coordenador/vincular-aluno/aluno-vinculado-outra-escola.png" alt="">
+                    </li>
+                </ol>
+
+                <p>
+                    Após o aluno estar listado, o coordenador poderá fazer algumas alterações, como:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>5.1. Desvincular:</strong> Na tela de lista de alunos, ao
+                        clicar no botão "Desvincular" e em seguida em "Continuar" permite
+                        remover o vínculo do aluno com a escola para aquele ano letivo. Uma
+                        mensagem de sucesso confirma a desvinculação.
+
+                        <img src="../public/images/imgs_coordenador/vincular-aluno/desvincular.png" alt="">
+                    </li>
+
+                    <li>
+                        <strong>5.2. Ver Detalhes:</strong> Ao clicar no nome do aluno,
+                        leva a página "Dados do Aluno".
+
+                        <img src="../public/images/imgs_coordenador/vincular-aluno/ver-detalhes.png" alt="">
+                    </li>
+                    
+                    <li>
+                        <strong>5.3. Editar:</strong> Na página dos dados do aluno o
+                        coordenador pode "Editar" os dados do aluno em um formulário.
+
+                        <img src="../public/images/imgs_coordenador/vincular-aluno/editar.png" alt="">
+                    </li>
+
+                    <li>
+                        <strong>Excluir:</strong> Na página dos dados do aluno o
+                        coordenador pode "Excluir" o aluno do sistema, mediante confirmação.
+
+                        <img src="../public/images/imgs_coordenador/vincular-aluno/excluir.png" alt="">
+                    </li>
+                </ul>
+            </section>
+</div>
+
+<style>
+    p {
+        color: var(--text-muted); 
+        line-height: 1.6;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    ul, ol {
+        padding-top: 1rem;
+        padding-left: 1.5rem;
+    }
+</style>

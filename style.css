@@ -1,0 +1,350 @@
+:root {
+    --primary: #0d7ff2;
+    --primary-light: rgba(13, 127, 242, 0.1);
+    --accent: #f97316;
+    --bg-body: #f8fafc;
+    --bg-surface: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+
+    /* Tamanhos e Fontes */
+    --sidebar-width: 280px;
+    --header-height: 70px;
+    --font-main: 'Lexend', sans-serif;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+}
+
+.dark {
+    --bg-body: #0f172a;
+    --bg-surface: #1e293b;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --border-color: #334155;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--bg-body);
+    color: var(--text-main);
+    height: 100vh;
+}
+
+a { 
+    text-decoration: none; 
+    color: inherit; 
+}
+
+.material-symbols-outlined { 
+    vertical-align: middle; 
+}
+
+/* =========================================
+   2. Layout Principal
+   ========================================= */
+.app-container {
+    display: flex;
+    height: 100%;
+    width: 100%;
+}
+
+/* =========================================
+   3. Sidebar
+   ========================================= */
+.sidebar {
+    width: var(--sidebar-width);
+    background-color: var(--bg-surface);
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    z-index: 20;
+}
+
+.logo-sigpei {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.sidebar-header { 
+    padding: 1.5rem; 
+    padding-bottom: 1rem; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    gap: 0.75rem; 
+
+}
+.logo-icon { background: var(--primary-light); color: var(--primary); padding: 0.5rem; border-radius: var(--radius-md); }
+.app-title h1 { font-size: 1.125rem; font-weight: 700; line-height: 1.2; }
+.app-title span { font-size: 0.75rem; color: var(--text-muted); font-weight: 500; }
+
+.search-box { padding: 0 1rem 0.5rem; position: relative; }
+.search-input {
+    width: 100%;
+    background: var(--bg-body);
+    border: 1px solid transparent;
+    padding: 0.5rem 0.75rem 0.5rem 2.5rem;
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+    color: var(--text-main);
+}
+.search-input:focus { outline: 2px solid var(--primary); background: var(--bg-surface); }
+.search-icon { position: absolute; left: 1.75rem; top: 0.6rem; color: var(--text-muted); font-size: 1.2rem; }
+
+.nav-menu { flex: 1; overflow-y: auto; padding: 1rem 0.75rem; }
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--radius-md);
+    color: var(--text-main);
+    font-weight: 500;
+    transition: background 0.2s;
+    margin-bottom: 0.25rem;
+}
+
+.nav-link:hover { background-color: var(--bg-body); }
+.nav-link.active {
+    background-color: var(--primary-light);
+    color: var(--primary);
+}
+
+/* =========================================
+   4. Main Content
+   ========================================= */
+.main-content {
+    flex: 1;
+    overflow-y: auto;
+    position: relative;
+    background-color: var(--bg-body);
+    scroll-behavior: smooth;
+}
+
+/* Header Sticky */
+.top-bar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* Ajuste para dark mode no JS ou manual: background: rgba(15, 23, 42, 0.8); */
+
+.breadcrumb { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: var(--text-muted); }
+.breadcrumb .current { color: var(--primary); background: var(--primary-light); padding: 0.1rem 0.5rem; border-radius: 0.25rem; }
+
+.btn-report {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-surface);
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+.btn-report:hover { color: var(--primary); background: var(--bg-body); }
+
+/* Conteúdo da Página */
+.page-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem 6rem;
+}
+
+.hero-title h1 { font-size: 2.5rem; margin-bottom: 1rem; font-weight: 700; }
+.hero-title p { font-size: 1.25rem; color: var(--text-muted); line-height: 1.6; }
+
+
+/* Seções */
+.section-title { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1.5rem; }
+.section-marker { height: 2rem; width: 0.25rem; background-color: var(--accent); border-radius: 1rem; }
+.section-title h2 { font-size: 1.5rem; font-weight: 700; }
+
+.note-box {
+    background: rgba(59, 130, 246, 0.1); /* Azul bem claro */
+    border-left: 4px solid #60a5fa;
+    padding: 1rem;
+    border-radius: 0 0.5rem 0.5rem 0;
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+}
+
+/* Footer */
+.page-footer {
+    border-top: 1px solid var(--border-color);
+    padding: 2rem;
+    background: var(--bg-body);
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+/* Estilo para o link que tem submenu (alinha a setinha à direita) */
+.submenu-toggle {
+    justify-content: space-between !important;
+    cursor: pointer;
+}
+
+/* A lista de itens do submenu (escondida por padrão) */
+.submenu-items {
+    display: none; /* Escondido */
+    flex-direction: column;
+    padding-left: 1rem; /* Recuo para a direita */
+    margin-bottom: 0.5rem;
+    border-left: 2px solid var(--border-color); /* Linha vertical guia */
+    margin-left: 1.2rem; /* Alinha a linha guia com o ícone de cima */
+}
+
+/* Classe que o JS vai adicionar para MOSTRAR o menu */
+.submenu-items.open {
+    display: flex; /* Aparece */
+    animation: slideDown 0.3s ease-out;
+}
+
+/* Estilo dos links filhos (menores e mais discretos) */
+.sub-link {
+    font-size: 0.85rem !important;
+    padding: 0.4rem 0.75rem !important;
+    color: var(--text-muted);
+}
+
+/* Animação da setinha girando */
+.arrow-icon {
+    transition: transform 0.3s ease;
+    font-size: 1.2rem !important;
+}
+
+/* Quando o menu está aberto, gira a seta */
+.submenu-toggle.active .arrow-icon {
+    transform: rotate(180deg);
+}
+
+/* Pequena animação de descida */
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsividade */
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-muted);
+    margin-right: 1rem;
+}
+
+/* Fundo escuro quando o menu abre no mobile */
+.sidebar-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 15; /* Fica atrás da sidebar (20) mas na frente do conteúdo */
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+/* Regras para Tablets e Celulares (< 768px) */
+@media (max-width: 768px) {
+    
+    /* 1. Ajuste da Sidebar para Mobile */
+    .sidebar {
+        position: fixed; /* Solta do layout flex */
+        height: 100vh;
+        left: -100%; /* Esconde para fora da tela */
+        top: 0;
+        transition: left 0.3s ease-in-out; /* Animação suave */
+        box-shadow: 4px 0 15px rgba(0,0,0,0.1);
+    }
+
+    /* Classe que o JS vai adicionar para mostrar a sidebar */
+    .sidebar.show-sidebar {
+        left: 0;
+    }
+
+    /* Mostrar o overlay quando sidebar estiver aberta */
+    .sidebar-overlay.active {
+        display: block;
+        opacity: 1;
+    }
+
+    /* 2. Ajuste do Botão de Menu */
+    .menu-btn {
+        display: block; /* Aparece apenas no mobile */
+    }
+
+    /* 3. Ajustes de Espaçamento e Texto */
+    .page-container {
+        padding: 1.5rem 1rem 4rem; /* Reduz padding lateral */
+    }
+
+    .hero-title h1 {
+        font-size: 1.75rem; /* Diminui título */
+    }
+
+    .top-bar {
+        padding: 1rem; /* Reduz padding do header */
+    }
+
+    /* Esconde o breadcrumb em telas muito pequenas para limpar visual */
+    .breadcrumb {
+        font-size: 0.75rem;
+    }
+    
+    .btn-report span:last-child {
+        display: none; /* Esconde o texto "Reportar", deixa só o ícone */
+    }
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;  
+  display: inline-block;
+  line-height: 1;
+  text-transform: none;
+  letter-spacing: normal;
+  word-wrap: normal;
+  white-space: nowrap;
+  direction: ltr;
+  
+  vertical-align: middle; 
+
+  -webkit-font-smoothing: antialiased;
+}
+
+[vw] {
+  position: fixed !important;
+  bottom: 20px !important;
+  right: 20px !important;
+  z-index: 999999 !important;
+}
+
+[vw-access-button] {
+  z-index: 999999 !important;
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>SIGPEI - Docs</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+<div class="app-container">
+    
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <img src="public/logo/sigpei-logo.png" alt="logo do sigpei" class="logo-sigpei">
+        </div>
+
+        <div class="search-box">
+            <span class="material-symbols-outlined search-icon">search</span>
+            <input class="search-input" type="text" placeholder="Procurar...">
+        </div>
+
+        <nav class="nav-menu custom-scrollbar">
+            <a class="nav-link active" href="#" data-page="home.html">
+                <span class="material-symbols-outlined">menu_book</span>
+                Introdução
+            </a>
+            
+            <a class="nav-link" href="#" data-page="login.html">
+                <span class="material-symbols-outlined">key</span>
+                Login
+            </a>
+            
+            <a class="nav-link" href="#" data-page="criar-conta.html">
+                <span class="material-symbols-outlined">person_add</span>
+                Criar Conta
+            </a>
+
+            <div style="border-top: 1px solid var(--border-color); margin: 1rem 0;"></div>
+
+            <div class="nav-group">
+                <a class="nav-link submenu-toggle" href="#">
+                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                        <span class="material-symbols-outlined">admin_panel_settings</span>
+                        Coordenador
+                    </div>
+                    <span class="material-symbols-outlined arrow-icon">expand_more</span>
+                </a>
+
+                <div class="submenu-items">
+                    <a class="nav-link sub-link" href="#" data-page="perfis/coordenador/coord-componentes.html">
+                        Componentes Curriculares
+                    </a>
+                    <a class="nav-link sub-link" href="#" data-page="perfis/coordenador/coord-niveis.html">
+                        Níveis de Ensino
+                    </a>
+                    <a class="nav-link sub-link" href="#" data-page="perfis/coordenador/coord-geren-professores.html">
+                        Gerenciar Professores
+                    </a>
+                    <a class="nav-link sub-link" href="#" data-page="perfis/coordenador/coord-geren-sala.html">
+                        Gerenciar Sala de Recursos
+                    </a>
+                    <a class="nav-link sub-link" href="#" data-page="perfis/coordenador/coord-vincular-aluno.html">
+                        Vincular Aluno ao Professor
+                    </a>
+                </div>
+            </div>
+
+            <div class="nav-group">
+                <a class="nav-link submenu-toggle" href="#">
+                    <div style="display: flex; align-items: center; gap: 0.75rem;">
+                        <span class="material-symbols-outlined">school</span>
+                        Professor
+                    </div>
+                    <span class="material-symbols-outlined arrow-icon">expand_more</span>
+                </a>
+                <div class="submenu-items">
+                    <a class="nav-link sub-link" href="#" data-page="perfis/professor/acomodacoes-ambientais.html">Acomodações Ambientais</a>
+                    <a class="nav-link sub-link" href="#" data-page="perfis/professor/acomodacoes-institucionais.html">Acomodações Institucionais</a>
+                    <a class="nav-link sub-link" href="#" data-page="perfis/professor/acomodacoes-avaliativas.html">Acomodações Avaliativa</a>
+                    <a class="nav-link sub-link" href="#" data-page="perfis/professor/potencialidades.html">Potencialidades</a>
+                    <a class="nav-link sub-link" href="#" data-page="perfis/professor/necessidades-apoio.html">Necessidade de Apoio</a>
+                    <a class="nav-link sub-link" href="#" data-page="perfis/professor/plano-curricular.html">Plano Curricular</a>
+                    <a class="nav-link sub-link" href="#" data-page="perfis/professor/orientacoes-colaborativas.html">Orientações Colaborativas</a>
+                </div>
+            </div>
+        </nav>
+    </aside>
+
+    <main class="main-content">
+        
+        <header class="top-bar">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                
+                <button class="menu-btn" onclick="toggleSidebar()">
+                    <span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+                </button>
+
+                <nav class="breadcrumb">
+                    <span class="material-symbols-outlined">home</span>
+                    <span>/</span>
+                    <a href="#">Documentação</a>
+                    <span>/</span>
+                    <span class="current">Atual</span>
+                </nav>
+            </div>
+
+            <button class="btn-report">
+                <span class="material-symbols-outlined" style="font-size: 18px;">bug_report</span>
+                <span>Reportar Erro</span>
+            </button>
+        </header>
+
+        <div id="content"></div>
+
+        <footer class="page-footer">
+            <p>© 2025 SIGPEI. Todos os direitos reservados.</p>
+            <div style="display: flex; gap: 1.5rem;">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Support</a>
+            </div>
+        </footer>
+
+    </main>
+</div>
+
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+
+<script src="index.js"></script>
+
+<div class="sidebar-overlay" onclick="toggleSidebar()"></div>
+
+</body>
+</html>

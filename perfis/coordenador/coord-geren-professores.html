@@ -1,0 +1,123 @@
+<div class="page-container">
+            
+            <div class="hero-title">
+                <h1>Gerenciar Professores</h1>
+                <p>
+                    Esta seção descreve como um Coordenador gerencia os profissionais, como
+                    professores especiais, associados a uma escola em um ano letivo
+                    específico.
+                </p>
+            </div>
+
+            <section style="margin-bottom: 3rem; margin-top: 3rem;">
+                <div class="section-title">
+                    <div class="section-marker"></div>
+                    <h2>Gerenciando Professores</h2>
+                </div>
+
+                <p>
+                    No painel do coordenador, selecione a opção <strong>"Profissionais"</strong>.
+                </p>
+
+                <img src="../public/images/imgs_coordenador/gerenciamento-professores/opcao-profissionais.png" alt="">
+
+                <p>
+                    Na tela "Profissionais da Escola" clique em <strong>"Criar/Vincular Profissional"</strong>.
+                </p>
+
+                <img src="../public/images/imgs_coordenador/gerenciamento-professores/criar-vinculo.png" alt="">
+
+                <p>
+                    Digite o CPF do profissional e clique no botão <strong>"Buscar CPF"</strong>.
+                </p>
+
+                <img src="../public/images/imgs_coordenador/gerenciamento-professores/buscar-cpf.png" alt="">
+
+                <p>
+                    O sistema irá tratar três cenários:
+                </p>
+
+                <ol>
+                    <li>
+                        <strong>Novo profissional:</strong> Se o CPF não for
+                        encontrado, um formulário de "Novo profissional" é exibido para
+                        cadastrar seus dados de acesso e dados pessoais. Ao salvar, o
+                        profissional é criado e vinculado com sucesso.
+
+                        <img src="../public/images/imgs_coordenador/gerenciamento-professores/novo-profissional-forms.png" alt="">
+                    </li>
+
+                    <li>
+                        <strong>Profissional Existente (Não Vinculado):</strong> Se o
+                        profissional existe no sistema mas não está vinculado à
+                        escola/ano, o sistema pergunta "Deseja vincular agora?". Ao
+                        confirmar, o profissional é vinculado.
+
+                        <img src="../public/images/imgs_coordenador/gerenciamento-professores/novo-profissional-forms.png" alt="">
+                    </li>
+
+                    <li>
+                        <strong>Profissional Já Vinculado:</strong> Se o profissional
+                        já está vinculado à escola e ao ano letivo, o sistema apenas
+                        exibe uma mensagem informativa.
+
+                        <img src="../public/images/imgs_coordenador/gerenciamento-professores/profissional-vinculado.png" alt="">
+                    </li>
+                </ol>
+
+                <p>
+                    Com o profissional vinculado, clicar no nome dele irá levar à página
+                    "Dados do Profissional", em que o coordenador poderá fazer algumas
+                    alterações, como:
+                </p>
+
+                <ul>
+                    <li>
+                        <strong>Editar:</strong> Clicar em "Editar" irá abrir um
+                        formulário e poderá alterar os dados como nome, cpf e categoria
+                        profissional.
+
+                        <img src="../public/images/imgs_coordenador/gerenciamento-professores/editar-professor.png" alt="">
+                    </li>
+
+                    <li>
+                        <strong>Excluir:</strong> Clicar em "Excluir" e confirmar a
+                        exclusão do profissional do sistema.
+
+                        <img src="../public/images/imgs_coordenador/gerenciamento-professores/excluir-professor.png" alt="">
+                    </li>
+                    
+                    <li>
+                        <strong>Vincular Aluno:</strong> Clicar em "Vincular" e confirmar a
+                        vinculação do aluno ao profissional.
+
+                        <img src="../public/images/imgs_coordenador/gerenciamento-professores/vincular-aluno.png" alt="">
+                    </li>
+
+                    <li>
+                        <strong>Desvincular Aluno:</strong> Clicar em "Desvincular" 
+                        para remover o aluno vinculado ao profissional.
+
+                        <img src="../public/images/imgs_coordenador/gerenciamento-professores/desvincular-aluno.png" alt="">
+                    </li>
+                </ul>
+            </section>
+</div>
+
+<style>
+    p {
+        color: var(--text-muted); 
+        line-height: 1.6;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    ul, ol {
+        padding-top: 1rem;
+        padding-left: 1.5rem;
+    }
+</style>
